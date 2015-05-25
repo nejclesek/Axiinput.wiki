@@ -30,6 +30,6 @@ Start with step 4 if you already installed everything.
 ### Tips:
 
 * Make sure you run your games in "borderless window" mode, or press Alt + enter. You may get a black picture otherwise.
-* Make sure port forwarding is configured, the default port is 8128, using UDP.
+* Make sure port [forwarding](https://youtu.be/vFHVeWNP9Sk) is configured, the default port is 8128, using UDP.
 
 * For the best audio/video performance in AnyDesk ajust resolution of both displays, try to match them. Lowering resolution will improve response time and FPS that you actually receive.
