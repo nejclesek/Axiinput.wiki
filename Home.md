@@ -4,7 +4,7 @@ Welcome to the Axiinput wiki!
 
 Use this for proper remote gaming input with a combination of your favorite remote desktop application for audio/video.
 
-You can **download** binary build [here](https://www.dropbox.com/s/vzpd4ynasp6eg8r/Axiinput.zip?dl=0).
+You can **download** binary build [here](https://drive.google.com/file/d/1c_0ky4VqfwLrkTMvXtu6NIfjHpBOce7g/view?usp=sharing).
 
 ## Why?
 
@@ -15,7 +15,7 @@ Follow these steps, for the best experience:
 
 Start with step 4 if you already installed everything.
 
-1. [Download](https://www.dropbox.com/s/vzpd4ynasp6eg8r/Axiinput.zip?dl=0) (or compile code)
+1. [Download](https://drive.google.com/file/d/1c_0ky4VqfwLrkTMvXtu6NIfjHpBOce7g/view?usp=sharing) (or compile code)
 2. Download AnyDesk: http://anydesk.com
 3. Install/Run AnyDesk on PCs you want to connect to, DO NOT RUN AS ADMINISTRATOR (for best experience)
 
